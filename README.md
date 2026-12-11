@@ -11,6 +11,9 @@ Claude Code plugin that checks every reply and every file edit against your CLAU
 
 <sub>The handler it is checking is <a href="demo/src/orders.ts">demo/src/orders.ts</a>.</sub>
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Why
 
 CLAUDE.md is context, not a constraint. It holds for a few turns, then a handler shows up with raw SQL in it and a test quietly becomes `it.skip`. Nothing checks the output against the rules, so this does.
